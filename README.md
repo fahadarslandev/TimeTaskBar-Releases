@@ -75,6 +75,7 @@ Compare the printed hash with the contents of `TimeTaskBar-Setup-X.X.X.X.exe.sha
 
 | Version | Highlights |
 |---|---|
+| **v1.7.3** | Borderless **Update Found** modal with release change details, periodic background auto-checks (ETag-cached), and guaranteed post-update app relaunch |
 | **v1.7.2** | Clean **Fahad Arslan** publisher branding (`TimeTaskBar-CodeSigning.cer`) and simple user-friendly update notifications |
 | **v1.7.1** | Clean generic Oracle configuration (zero hardcoded connection presets or organization names) with automated verified GitHub Releases + LAN distribution |
 | **v1.7.0** | Interactive Attendance Summary KPI cards with **hover date/detail tooltips** and **click-to-filter** drill-down (`Show All Days` bar, themed holiday modal), plus default LAN update integration |
